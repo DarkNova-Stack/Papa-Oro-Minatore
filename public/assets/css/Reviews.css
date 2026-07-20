@@ -1,0 +1,155 @@
+/* ==================================================
+   REVIEWS PAGE
+================================================== */
+
+.rating-box {
+
+    text-align: center;
+
+    padding: 60px;
+
+    background: #1a140d;
+
+    border-radius: 30px;
+
+    border: 1px solid rgba(255, 211, 63, .15);
+
+    max-width: 900px;
+
+    margin: auto;
+}
+
+.rating-stars {
+
+    font-size: 4rem;
+
+    color: #ffd33f;
+
+    margin-bottom: 15px;
+}
+
+.category-card {
+
+    height: 100%;
+
+    background: #1a140d;
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    border: 1px solid rgba(255, 211, 63, .15);
+
+    transition: .4s;
+}
+
+.category-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 0 30px rgba(255, 211, 63, .2);
+}
+
+.category-icon {
+
+    font-size: 3rem;
+
+    margin-bottom: 20px;
+}
+
+.review-stars {
+
+    color: #ffd33f;
+
+    font-size: 1.4rem;
+
+    margin-bottom: 15px;
+}
+
+.featured-review {
+
+    padding: 80px;
+
+    text-align: center;
+
+    border-radius: 35px;
+
+    background:
+        linear-gradient(135deg,
+            rgba(255, 211, 63, .08),
+            rgba(255, 211, 63, .02));
+
+    border: 1px solid rgba(255, 211, 63, .15);
+}
+
+.featured-stars {
+
+    font-size: 4rem;
+
+    color: #ffd33f;
+
+    margin-bottom: 20px;
+}
+
+.featured-review p {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    font-size: 1.2rem;
+}
+
+.review-form-wrapper {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    background: #1a140d;
+
+    padding: 50px;
+
+    border-radius: 30px;
+
+    border: 1px solid rgba(255, 211, 63, .15);
+}
+
+.review-input {
+
+    background: #120f0a !important;
+
+    border: 1px solid rgba(255, 211, 63, .15) !important;
+
+    color: #f4f0e7 !important;
+
+    padding: 15px;
+}
+
+.review-input:focus {
+
+    box-shadow: none !important;
+
+    border-color: #ffd33f !important;
+}
+
+.review-input::placeholder {
+    color: #aaa;
+}
+
+@media(max-width:768px) {
+
+    .rating-box,
+    .featured-review,
+    .review-form-wrapper {
+
+        padding: 30px;
+    }
+
+    .featured-stars {
+        font-size: 3rem;
+    }
+
+}
